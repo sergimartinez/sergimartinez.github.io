@@ -24,9 +24,9 @@ author:
   avatar           : "profile.png"
   name             : "Sergi Martínez"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher in political and social sciences"
-  location         : "University Carlos III of Madrid"
-  employer         : "Social Sciences Department"
+  bio              : "Researcher in political science"
+  location         : # ""
+  employer         : "University Carlos III of Madrid"
   uri              : # URL
   email            : "smsoler@clio.uc3m.es" 
 
